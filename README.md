@@ -101,5 +101,3 @@ Excel · SQL · Python · Power BI · Tableau
 
 Tableau Public hosts the live dashboard. All figures are in EGP million and come from the companies' published quarterly financial statements.
 
-
-
