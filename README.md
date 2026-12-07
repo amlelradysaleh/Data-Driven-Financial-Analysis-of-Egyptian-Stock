@@ -95,15 +95,6 @@ Excel · SQL · Python (pandas, Plotly, Streamlit) · Power BI · Tableau
 | [Infographic](Infography.png) | View the project infographic. |
 | [Final Presentation](EGX_Financial_Analysis_Presentation.pptx) | Download the PowerPoint presentation. |
 
-## ▶️ Run the Streamlit Dashboard Locally
 
-Unzip `PYTHON FINAL.zip`, open the `fintech_dashboard_v2` folder in a terminal, then run:
 
-```bash
-pip install -r requirements.txt
-streamlit run app.py
-```
 
-## ℹ️ Data Note
-
-All figures are in EGP million and come from the companies' published quarterly financial statements. This is an educational project and not investment advice.
