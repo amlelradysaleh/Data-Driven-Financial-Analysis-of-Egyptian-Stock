@@ -87,7 +87,7 @@ Excel · SQL · Python (pandas, Plotly, Streamlit) · Power BI · Tableau
 
 | Deliverable | What to open |
 |---|---|
-| [Live Tableau Dashboard](TABLEAU_PUBLIC_LINK) | Explore the five dashboards online with the Company, Year, and Quarter filters. |
+| [Live Tableau Dashboard]([TABLEAU_PUBLIC_LINK](https://public.tableau.com:9443/views/finalprojectmenna/INTRO?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)) | Explore the five dashboards online with the Company, Year, and Quarter filters. |
 | [Python & Streamlit Dashboard](PYTHON%20FINAL.zip) | Download the Python project: data preparation, financial metrics, statistical analysis, the analysis notebook, and the Streamlit app. |
 | [SQL](new%20sql.sql) | Browse the schema and analytical queries. |
 | [Power BI](power%20bi%20statemnt.zip) | Download the Power BI report, DAX measures, and data. |
