@@ -1,6 +1,25 @@
 # Data-Driven-Financial-Analysis-of-Egyptian-Stock
 Data-Driven Financial Analysis  of Egyptian Stock
+## 📊 Dashboards Download
 
+All project dashboards are available in one shared folder. It contains 5 dashboards for each tool:
+
+| Tool | File | Dashboards |
+|---|---|---|
+| Power BI | `.pbix` | 5 |
+| Tableau | `.twbx` | 5 |
+| Excel | `.xlsx` | 5 |
+
+[![Open Dashboards Folder](https://img.shields.io/badge/OneDrive-Open%20Dashboards%20Folder-0078D4?style=for-the-badge&logo=microsoftonedrive&logoColor=white)](https://1drv.ms/f/c/ae7aae268e8812b3/IgC_gfP8a9ixR6L-ttDo3aHcAdpnPy4uYtTHBYW8uF8sVls?e=HHNrbs)
+
+🔗 **Link:** https://1drv.ms/f/c/ae7aae268e8812b3/IgC_gfP8a9ixR6L-ttDo3aHcAdpnPy4uYtTHBYW8uF8sVls?e=HHNrbs
+
+> **How to open the files:**
+> - **Power BI (`.pbix`):** open with [Power BI Desktop](https://www.microsoft.com/power-platform/products/power-bi/desktop) (free).
+> - **Tableau (`.twbx`):** open with [Tableau Public](https://public.tableau.com/app/discover) or [Tableau Reader](https://www.tableau.com/products/reader) (free).
+> - **Excel (`.xlsx`):** open with Microsoft Excel.
+>
+> The folder is **view & download only**. The original files can't be edited.
 # Financial Performance Dashboard – EGX (eFinance & Fawry)
 
 ## 📌 Project Overview
